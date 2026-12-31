@@ -164,6 +164,7 @@ function verifyReusableArtifact(file, flag, target, label) {
 function prepareBaseAssets() {
   run("./gradlew", [
     ":target_lwjgl_desktop:buildAssetsEPK",
+    ":target_lwjgl_desktop:buildSilentSoundsEPK",
     "--console=plain",
     "--no-daemon",
     "--max-workers=1",
@@ -171,11 +172,17 @@ function prepareBaseAssets() {
     "-Dorg.gradle.jvmargs=-Xmx4096m -Xss4m -XX:MaxMetaspaceSize=768m -XX:+UseG1GC"
   ]);
   const packed = path.join(repo, "target_lwjgl_desktop", "build", "epk", "assets.epk");
-  const hosted = path.join(repo, "target_teavm", "build", "web", "assets.epk");
+  const silentSounds = path.join(repo, "target_lwjgl_desktop", "build", "epk", "sounds.epk");
+  const hostedDir = path.join(repo, "target_teavm", "build", "web");
+  const hostedAssets = path.join(hostedDir, "assets.epk");
+  const hostedSounds = path.join(hostedDir, "sounds.epk");
   if (!fs.existsSync(packed)) fail("buildAssetsEPK completed without producing assets.epk");
-  fs.mkdirSync(path.dirname(hosted), { recursive: true });
-  fs.copyFileSync(packed, hosted);
-  console.log(`[single-html] Installed source-matched assets.epk (${fs.statSync(hosted).size.toLocaleString()} bytes)`);
+  if (!fs.existsSync(silentSounds)) fail("buildSilentSoundsEPK completed without producing sounds.epk");
+  fs.mkdirSync(hostedDir, { recursive: true });
+  fs.copyFileSync(packed, hostedAssets);
+  fs.copyFileSync(silentSounds, hostedSounds);
+  console.log(`[single-html] Installed source-matched assets.epk (${fs.statSync(hostedAssets).size.toLocaleString()} bytes)`);
+  console.log(`[single-html] Installed empty sounds.epk (${fs.statSync(hostedSounds).size.toLocaleString()} bytes; gameplay audio is silent)`);
 }
 
 function compressedWasm(name, bytes) {
@@ -317,6 +324,14 @@ if (!fs.existsSync(decoderRoot)) {
 }
 
 let html = read("index.html").toString("utf8");
+
+ // The standalone payloads and workers are embedded by this packager, so the
+ // resulting one-file client is intended to work when opened as file://.
+ html = html.replace(
+   /\s*if\s*\(window\.location\.href\.indexOf\("file:"\)\s*===\s*0\)\s*\{\s*alert\("HTTP please, do not open this file locally, run a local HTTP server and load it via HTTP"\);\s*return;\s*\}/,
+   ""
+ );
+
 const iwaBundleURL = String(process.env.EAGLER_IWA_BUNDLE_URL || "").trim();
 if (iwaBundleURL) {
   let parsedIwaBundleURL;
@@ -342,8 +357,8 @@ const meshWasm = read("mesh-worker.wasm");
 const serverWasm = read("server-worker.wasm");
 const assets = read("assets.epk");
 const sounds = read("sounds.epk");
-if (!fs.existsSync(musicSource)) {
-  fail(`missing music EPK at ${musicSource}; build the regular TeaVM web assets first`);
+if (withMusic && !fs.existsSync(musicSource)) {
+  fail(`--with-music requested but no music EPK exists at ${musicSource}`);
 }
 const music = withMusic ? fs.readFileSync(musicSource) : null;
 const favicon = fs.readFileSync(path.join(repo, "game", "src", "main", "resources", "pack.png"));
@@ -706,7 +721,7 @@ console.log(`  music.epk:       ${(music ? music.length : 0).toLocaleString()} B
 console.log(`  output HTML:     ${outputBytes.toLocaleString()} B (${(outputBytes / 1_000_000).toFixed(2)} MB)`);
 console.log(`[single-html] wrote ${output}`);
 
-if (withoutMusic) {
+if (withoutMusic && fs.existsSync(musicSource)) {
   const musicPack = spawnSync(process.execPath, [
     path.join(repo, "wasm-toolchain", "export-music-resource-pack.js"),
     musicSource,
@@ -714,6 +729,8 @@ if (withoutMusic) {
   ], { cwd: repo, stdio: "inherit" });
   if (musicPack.error) fail(musicPack.error.message);
   if (musicPack.status !== 0) fail(`optional music pack export exited with code ${musicPack.status}`);
+} else if (withoutMusic) {
+  console.log("[single-html] Optional music EPK not present; skipping music resource-pack export");
 }
 
 if (withoutMusic && outputBytes > target && !diagnosticBuild && !fastPackage) {

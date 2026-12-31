@@ -1,0 +1,1299 @@
+{
+  "schemaVersion": 1,
+  "theme": {
+    "name": "Frost Glass",
+    "background": "#0B1018",
+    "panel": "#B8101218",
+    "border": "#52677F",
+    "accent": "#76D7F2",
+    "text": "#F3F6FF",
+    "muted": "#AAB7C8",
+    "pulse": true
+  },
+  "modules": {
+    "Speedometer": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide"
+    },
+    "Zoom": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "OutExpo"
+    },
+    "Fullbright": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Fade"
+    },
+    "Keystrokes": {
+      "enabled": true,
+      "keybind": 0,
+      "animation": "Bounce"
+    },
+    "Notifications": {
+      "enabled": true,
+      "keybind": 0,
+      "animation": "Slide"
+    },
+    "ArrayList": {
+      "enabled": true,
+      "keybind": 0,
+      "animation": "Slide"
+    },
+    "SprintResetHelper": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ComboCounter": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ReachDisplay": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "CPSCounter": {
+      "enabled": true,
+      "keybind": 0,
+      "animation": "Fade"
+    },
+    "TargetHUD": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "MaceSmashIndicator": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "WindChargeCooldown": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "SpearRangeIndicator": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "HitColor": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "CriticalParticles": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ShieldStatus": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "TotemCounter": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ArmorHUD": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "PotionHUD": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "CrosshairPlus": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Scale"
+    },
+    "AutoGG": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "DuelStats": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "DamageNumbers": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "SwingAnimation": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "PearlCooldown": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ToggleSprint": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ToggleSneak": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ParkourHelper": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "SafeWalk": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "AutoWalk": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ElytraTelemetry": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "JumpCircle": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "MotionBlur": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "StepAssist": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "Breadcrumbs": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "WaypointNavigator": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "CoordinatesHUD": {
+      "enabled": true,
+      "keybind": 0,
+      "animation": "Slide"
+    },
+    "ChunkBorders": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "BiomeDisplay": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "SlimesChunkFinder": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "VelocityIndicator": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "FallDistanceHUD": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "HorseStats": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "BoatTelemetry": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "AutoRespawn": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "AutoTool": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ChestHighlighter": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "InventoryHUD": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ItemCounter": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "NoRotate": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "AntiCactus": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "Freecam": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "NameTags": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "HealthTags": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ExtraParticles": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "SkinLayersToggle": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "DeathCoordinates": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "AutoText": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "QuickDrop": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ToolDurabilityWarn": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "SaturationHUD": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "LightLevelOverlay": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "SoundSubtitlesPlus": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "NameProtect": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "CustomChat": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ChatFilter": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "AutoReply": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ToolTipsPlus": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ItemPhysics": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "NoHurtCam": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "NoFireOverlay": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "NoPotionOverlay": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "GammaSlider": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "FOVChanger": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "TimeChanger": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "WeatherChanger": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "Panic": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ServerInfo": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "StreamerMode": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "FPSBooster": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ClearWater": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "LowShield": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ClickGUI": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "HUDEditor": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "Watermark": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "CustomFont": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ToggleMessages": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "TabGUI": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "KeybindManager": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ConfigSystem": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ProfileSwitcher": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ClientChat": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "MusicPlayer": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ScreenshotPlus": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "Waypoints": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ThemeManager": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ClockHUD": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "MemoryHUD": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "SessionTimer": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "PlayerESP": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ItemESP": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "StorageESP": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "Tracers": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "Chams": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "Trajectories": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "BlockOverlay": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "HoleESP": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "LightOverlay": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "TargetRing": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ChinaHat": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "WingsCosmetic": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "CapeSystem": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "CustomSky": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "FogChanger": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "Hitboxes": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "EntityHealthBars": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "ExplosionPreview": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "BeaconRange": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    },
+    "StructureBounds": {
+      "enabled": false,
+      "keybind": 0,
+      "animation": "Slide",
+      "settings": {
+        "showIndicator": true,
+        "opacity": 0.85,
+        "scale": 1,
+        "style": "Default"
+      }
+    }
+  },
+  "hud": {
+    "Speedometer": {
+      "x": 8,
+      "y": 72
+    },
+    "Keystrokes": {
+      "x": 8,
+      "y": 0
+    },
+    "CoordinatesHUD": {
+      "x": 8,
+      "y": 8
+    },
+    "CPSCounter": {
+      "x": 8,
+      "y": 42
+    }
+  }
+}

@@ -1,5 +1,7 @@
 package net.minecraft.client.gui;
 
+import client.integration.MinecraftHudCanvas;
+
 import com.google.common.collect.Lists;
 import com.mojang.authlib.GameProfile;
 import com.mojang.authlib.minecraft.BanDetails;
@@ -151,6 +153,9 @@ public class Gui {
       if (shouldRenderLevel) {
          profiler.push("hud");
          this.hud.extractRenderState(graphics, deltaTracker);
+         this.minecraft.clientBootstrap.renderHud(
+               new MinecraftHudCanvas(graphics, this.minecraft.font),
+               deltaTracker.getRealtimeDeltaTicks() / 20.0F);
          profiler.pop();
       }
 

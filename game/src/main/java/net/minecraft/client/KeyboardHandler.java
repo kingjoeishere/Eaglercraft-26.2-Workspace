@@ -1,5 +1,7 @@
 package net.minecraft.client;
 
+import client.ui.clickgui.ClickGuiScreen;
+
 import com.google.common.base.MoreObjects;
 import com.mojang.blaze3d.Blaze3D;
 import com.mojang.blaze3d.platform.ClipboardManager;
@@ -433,6 +435,14 @@ public class KeyboardHandler {
          }
 
          Screen screen = this.minecraft.gui.screen();
+         if (action == 1 && screen == null && this.minecraft.gui.overlay() == null) {
+            if (event.key() == 344) {
+               this.minecraft.gui.setScreen(new ClickGuiScreen(this.minecraft.clientBootstrap.getModules()));
+            } else {
+               this.minecraft.clientBootstrap.getModules().onKeyPressed(event.key());
+               this.minecraft.clientBootstrap.getConfig().save();
+            }
+         }
          if (screen != null) {
             switch (event.key()) {
                case 258:

@@ -76,3 +76,25 @@ tasks.register<JavaExec>("buildAssetsEPKWithWebUnreachable") {
 		"--include-web-unreachable"
 	)
 }
+
+// This source checkout does not include the copyrighted Minecraft OGG payloads.
+// Produce a valid empty sounds archive so the browser client can still boot and
+// play silently. Users can add an authorized sound pack later as a resource pack.
+tasks.register<JavaExec>("buildSilentSoundsEPK") {
+  group = "eaglercraft"
+  description = "Create an empty, verified sounds.epk for silent standalone builds"
+  val emptySoundsDir = layout.buildDirectory.dir("silent-sounds").get().asFile
+  val output = layout.buildDirectory.file("epk/sounds.epk").get().asFile
+  outputs.file(output)
+  doFirst {
+    emptySoundsDir.mkdirs()
+  }
+  classpath = sourceSets["main"].runtimeClasspath
+  mainClass = "net.lax1dude.eaglercraft.v1_8.sp.server.export.EPKPackagerMain"
+  args(
+    emptySoundsDir.absolutePath,
+    output.absolutePath,
+    "sounds.epk",
+    "--include-web-unreachable"
+  )
+}
